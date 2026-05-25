@@ -1,0 +1,21 @@
+# Python temporary files and bytecode cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local Claude settings
+.claude/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Editor and IDE configurations
+.vscode/
+.idea/
+*.swp
+
+# System temporary files
+.DS_Store
+Thumbs.db

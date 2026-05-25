@@ -1,0 +1,4 @@
+interface:
+  display_name: "General AI RD Workflow"
+  short_description: "Spec-driven workflow for software delivery tasks in any repository"
+  default_prompt: "Use $general-ai-rd-workflow to create requirements, design, tasks, plan, traceability matrix, implementation, review, tests, quality gates, and documentation for this repository task. Follow existing repository conventions and create the spec-driven delivery artifacts before coding."
