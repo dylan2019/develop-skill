@@ -2,7 +2,8 @@ name: Sync to Gitee
 
 on:
   push:
-    branches: [ master ]
+    branches: [ master, main ]
+
 
 jobs:
   repo-sync:
