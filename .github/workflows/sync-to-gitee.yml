@@ -1,0 +1,27 @@
+name: Sync to Gitee
+
+on:
+  push:
+    branches: [ master ]
+
+jobs:
+  repo-sync:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Mirror the Github repo to Gitee
+      uses: Yikun/gitee-mirror-action@master
+      with:
+        # 源端（GitHub）用户名/组织名
+        src: 'github/dylan2019'
+        
+        # 目的端（Gitee）用户名/组织名
+        dst: 'gitee/dylan2019'
+        
+        # 存放在 GitHub Secrets 中的 Gitee 私钥
+        dst_key: ${{ secrets.GITEE_PRIVATE_KEY }}
+        
+        # 目标同步的仓库名称
+        static_list: 'develop-skill'
+        
+        # 强制推送更新
+        force_update: true
